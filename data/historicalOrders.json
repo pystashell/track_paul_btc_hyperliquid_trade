@@ -3,6 +3,50 @@
     "order": {
       "coin": "BTC",
       "side": "B",
+      "limitPx": "51300.0",
+      "sz": "0.0",
+      "oid": 605465441603,
+      "timestamp": 1794696759943,
+      "triggerCondition": "N/A",
+      "isTrigger": false,
+      "triggerPx": "0.0",
+      "children": [],
+      "isPositionTpsl": false,
+      "reduceOnly": false,
+      "orderType": "Limit",
+      "origSz": "0.05",
+      "tif": "Gtc",
+      "cloid": null
+    },
+    "status": "filled",
+    "statusTimestamp": 1796299829856
+  },
+  {
+    "order": {
+      "coin": "BTC",
+      "side": "B",
+      "limitPx": "54545.0",
+      "sz": "0.0",
+      "oid": 617211368880,
+      "timestamp": 1795691900150,
+      "triggerCondition": "N/A",
+      "isTrigger": false,
+      "triggerPx": "0.0",
+      "children": [],
+      "isPositionTpsl": false,
+      "reduceOnly": false,
+      "orderType": "Limit",
+      "origSz": "0.05",
+      "tif": "Gtc",
+      "cloid": null
+    },
+    "status": "filled",
+    "statusTimestamp": 1796290755044
+  },
+  {
+    "order": {
+      "coin": "BTC",
+      "side": "B",
       "limitPx": "57912.0",
       "sz": "0.0",
       "oid": 617211330519,

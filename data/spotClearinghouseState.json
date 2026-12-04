@@ -5052,6 +5052,27 @@
           ]
         ]
       }
+    },
+    {
+      "runId": "20261204T011508.164971Z-4ebee6cb",
+      "capturedAt": "2026-12-04T01:15:11.593590+00:00",
+      "response": {
+        "balances": [
+          {
+            "coin": "USDC",
+            "token": 0,
+            "total": "61284.766787",
+            "hold": "57383.431176",
+            "entryNtl": "0.0"
+          }
+        ],
+        "tokenToAvailableAfterMaintenance": [
+          [
+            0,
+            "59708.439648"
+          ]
+        ]
+      }
     }
   ]
 }
