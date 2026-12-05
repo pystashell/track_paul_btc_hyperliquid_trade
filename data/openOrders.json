@@ -22075,6 +22075,129 @@
           "origSz": "0.16"
         }
       ]
+    },
+    {
+      "runId": "20261205T080709.036662Z-fe4adfa8",
+      "capturedAt": "2026-12-05T08:07:11.263472+00:00",
+      "response": [
+        {
+          "coin": "BTC",
+          "side": "B",
+          "limitPx": "35424.0",
+          "sz": "0.2",
+          "oid": 625349645945,
+          "timestamp": 1796421416599,
+          "origSz": "0.2"
+        },
+        {
+          "coin": "BTC",
+          "side": "A",
+          "limitPx": "70718.0",
+          "sz": "0.2",
+          "oid": 625343374204,
+          "timestamp": 1796420992397,
+          "origSz": "0.2"
+        },
+        {
+          "coin": "BTC",
+          "side": "A",
+          "limitPx": "69291.0",
+          "sz": "0.2",
+          "oid": 625343326700,
+          "timestamp": 1796420988813,
+          "origSz": "0.2"
+        },
+        {
+          "coin": "BTC",
+          "side": "A",
+          "limitPx": "67936.0",
+          "sz": "0.2",
+          "oid": 625343281480,
+          "timestamp": 1796420986190,
+          "origSz": "0.2"
+        },
+        {
+          "coin": "BTC",
+          "side": "A",
+          "limitPx": "66438.0",
+          "sz": "0.2",
+          "oid": 625343204590,
+          "timestamp": 1796420981627,
+          "origSz": "0.2"
+        },
+        {
+          "coin": "BTC",
+          "side": "A",
+          "limitPx": "62943.0",
+          "sz": "0.15",
+          "oid": 625343136805,
+          "timestamp": 1796420976018,
+          "origSz": "0.15"
+        },
+        {
+          "coin": "BTC",
+          "side": "A",
+          "limitPx": "64726.0",
+          "sz": "0.2",
+          "oid": 625343096143,
+          "timestamp": 1796420972720,
+          "origSz": "0.2"
+        },
+        {
+          "coin": "BTC",
+          "side": "A",
+          "limitPx": "59020.0",
+          "sz": "0.1",
+          "oid": 625342910088,
+          "timestamp": 1796420962773,
+          "origSz": "0.1"
+        },
+        {
+          "coin": "BTC",
+          "side": "A",
+          "limitPx": "61017.0",
+          "sz": "0.1",
+          "oid": 625342792822,
+          "timestamp": 1796420957162,
+          "origSz": "0.1"
+        },
+        {
+          "coin": "BTC",
+          "side": "A",
+          "limitPx": "57023.0",
+          "sz": "0.1",
+          "oid": 625342563491,
+          "timestamp": 1796420941907,
+          "origSz": "0.1"
+        },
+        {
+          "coin": "BTC",
+          "side": "A",
+          "limitPx": "54812.0",
+          "sz": "0.05",
+          "oid": 625342500874,
+          "timestamp": 1796420938717,
+          "origSz": "0.05"
+        },
+        {
+          "coin": "BTC",
+          "side": "B",
+          "limitPx": "40245.0",
+          "sz": "0.1",
+          "oid": 625341868043,
+          "timestamp": 1796420898716,
+          "origSz": "0.1"
+        },
+        {
+          "coin": "BTC",
+          "side": "B",
+          "limitPx": "37724.0",
+          "sz": "0.2",
+          "oid": 625337897708,
+          "timestamp": 1796420731294,
+          "origSz": "0.2"
+        }
+      ]
     }
   ]
 }

@@ -6639,5 +6639,44 @@
     "tid": 920342512949802,
     "feeToken": "USDC",
     "twapId": null
+  },
+  {
+    "coin": "BTC",
+    "px": "48292.0",
+    "sz": "0.05",
+    "side": "B",
+    "time": 1796414855152,
+    "startPosition": "2.36557",
+    "dir": "Open Long",
+    "closedPnl": "0.0",
+    "hash": "0xbf8941fbe4d193f8c102044a3e403a02060b00e17fd4b2ca6351ed4ea3d56de3",
+    "oid": 625084707430,
+    "crossed": false,
+    "fee": "0.362189",
+    "tid": 751698494509612,
+    "feeToken": "USDC",
+    "twapId": null
+  },
+  {
+    "coin": "BTC",
+    "px": "42861.0",
+    "sz": "0.05",
+    "side": "B",
+    "time": 1796425652000,
+    "startPosition": "2.41557",
+    "dir": "Open Long",
+    "closedPnl": "0.0",
+    "hash": "0x72b90d7c465cdfc57432044a4096d00214750061e15ffe971681b8cf0550b9b0",
+    "oid": 625349270477,
+    "crossed": false,
+    "fee": "0.321457",
+    "tid": 469118800596321,
+    "liquidation": {
+      "liquidatedUser": "0x63625cd7bd5cc7f9637e8c3866c4d17779f63326",
+      "markPx": "42997.0",
+      "method": "market"
+    },
+    "feeToken": "USDC",
+    "twapId": null
   }
 ]
