@@ -4,6 +4,28 @@
       "coin": "BTC",
       "side": "B",
       "limitPx": "44195.0",
+      "sz": "0.0",
+      "oid": 633419291159,
+      "timestamp": 1797131397473,
+      "triggerCondition": "N/A",
+      "isTrigger": false,
+      "triggerPx": "0.0",
+      "children": [],
+      "isPositionTpsl": false,
+      "reduceOnly": false,
+      "orderType": "Limit",
+      "origSz": "0.05",
+      "tif": "Gtc",
+      "cloid": null
+    },
+    "status": "filled",
+    "statusTimestamp": 1797315651858
+  },
+  {
+    "order": {
+      "coin": "BTC",
+      "side": "B",
+      "limitPx": "44195.0",
       "sz": "0.05",
       "oid": 633419291159,
       "timestamp": 1797131397473,
