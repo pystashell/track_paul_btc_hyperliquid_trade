@@ -6996,6 +6996,52 @@
         ],
         "time": 1797922343589
       }
+    },
+    {
+      "runId": "20261223T061854.130226Z-f2559293",
+      "capturedAt": "2026-12-23T06:18:58.133073+00:00",
+      "response": {
+        "marginSummary": {
+          "accountValue": "45137.830357",
+          "totalNtlPos": "118755.783231",
+          "totalRawUsd": "-73617.952874",
+          "totalMarginUsed": "39585.261077"
+        },
+        "crossMarginSummary": {
+          "accountValue": "45137.830357",
+          "totalNtlPos": "118755.783231",
+          "totalRawUsd": "-73617.952874",
+          "totalMarginUsed": "39585.261077"
+        },
+        "crossMaintenanceMarginUsed": "1484.44729",
+        "withdrawable": "4849.435947",
+        "assetPositions": [
+          {
+            "type": "oneWay",
+            "position": {
+              "coin": "BTC",
+              "szi": "2.51557",
+              "leverage": {
+                "type": "cross",
+                "value": 3
+              },
+              "entryPx": "66502.8",
+              "positionValue": "118755.783231",
+              "unrealizedPnl": "-48536.691442",
+              "returnOnEquity": "-0.8703922553",
+              "liquidationPx": "28937.7280456305",
+              "marginUsed": "39585.261077",
+              "maxLeverage": 40,
+              "cumFunding": {
+                "allTime": "5359.749295",
+                "sinceOpen": "4920.862688",
+                "sinceChange": "192.592593"
+              }
+            }
+          }
+        ],
+        "time": 1798006737831
+      }
     }
   ]
 }
