@@ -6797,5 +6797,22 @@
     "tid": 840425722648189,
     "feeToken": "USDC",
     "twapId": null
+  },
+  {
+    "coin": "BTC",
+    "px": "50456.0",
+    "sz": "0.05",
+    "side": "A",
+    "time": 1798192682627,
+    "startPosition": "2.51557",
+    "dir": "Close Long",
+    "closedPnl": "-802.34",
+    "hash": "0x0fbaba9a459177371134044bbb74fc0210ad007fe0949609b38365ed04955121",
+    "oid": 633419015082,
+    "crossed": false,
+    "fee": "0.378419",
+    "tid": 1012424128467152,
+    "feeToken": "USDC",
+    "twapId": null
   }
 ]
